@@ -11,7 +11,8 @@ document.querySelectorAll('[data-filter]').forEach(button => {
       project.hidden = filter !== 'all' && !project.dataset.category.split(' ').includes(filter);
       if (!project.hidden) count++;
     });
-    document.querySelector('#filter-status').textContent = `แสดง ${count} ผลงาน`;
+    updateProjectStatus();
   });
 });
 document.querySelector('#year').textContent = new Date().getFullYear();
+
